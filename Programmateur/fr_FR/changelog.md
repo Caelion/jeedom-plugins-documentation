@@ -43,10 +43,8 @@ Changelog Stable
     - Delay & Time : mise à jour suite évolution du core
   - Ajout vue tableau dans la page "mes programmateurs"
   - Suppression branche V3
-
-Note : pour vos équipements actuels, vous pouvez appliquer le même correctif en faisant :
-
-Edition du widget des commandes on et off en desktop et mobile : choisir core>binaryswitch et cocher "retour à la ligne après".
+  Note : pour vos équipements actuels, vous pouvez appliquer le même correctif en faisant :
+  Edition du widget des commandes on et off en desktop et mobile : choisir core>binaryswitch et cocher "retour à la ligne après".
 - 03/10/2024 :
   - Correction non static function (merci Henribi/Fabrice)
 - 14/06/2025 :
@@ -62,5 +60,5 @@ Changelog Beta
 ===
 (passage en stable 7 jours après le dernier message sur le community ou sur le repo)
 
-- 14/06/2025 :
-  - 
+- 28/12/2026 :
+  - Ajout d'un contrôle sur les modifications de crons en cas d'équipement avec id similaires (12 / 123 par exemple)
