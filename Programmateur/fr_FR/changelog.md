@@ -64,3 +64,5 @@ Changelog Beta
 
 - 28/12/2026 :
   - Ajout d'un contrôle sur les modifications de crons en cas d'équipement avec id similaires (12 / 123 par exemple)
+  - Correctif pour ne pas exécuter l'action on si l'équipement est désactivé entre temps
+  - Correctif où l'arrêt pouvait être supprimé trop tôt en cas de changement
